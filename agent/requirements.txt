@@ -4,7 +4,7 @@ opentelemetry-sdk
 opentelemetry-exporter-gcp-trace
 opentelemetry-exporter-otlp-proto-http
 requests
-google-adk==1.31.1  # pinned: matches local dev (patch_cli.py tested against this version)
+google-adk==2.5.0  # pinned: matches local dev (patch_cli.py tested against this version)
 cloudpickle
 pydantic>=2.9.0
 opentelemetry-instrumentation-grpc
